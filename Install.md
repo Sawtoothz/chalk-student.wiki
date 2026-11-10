@@ -2,9 +2,10 @@
 
 **Time:** about 20 minutes · **Runs on:** Linux, macOS, or Windows with WSL 2
 
-> [!NOTE]
-> On Windows, install **WSL 2** with Ubuntu (`wsl --install` in PowerShell as administrator) and run every command
-> below inside the Ubuntu terminal.
+> [!TIP]
+> **On Windows?** The easiest way is Docker: see [Windows (and any OS) with Docker](Windows-and-Docker). It skips
+> this whole page. Otherwise, install **WSL 2** with Ubuntu (`wsl --install` in PowerShell as administrator) and run
+> every command below inside the Ubuntu terminal.
 
 ## Step 1: Tools
 

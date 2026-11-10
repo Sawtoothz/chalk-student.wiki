@@ -3,6 +3,7 @@
 **📚 Learn**
 
 - 1 · [Install](Install)
+  - [Windows / Docker](Windows-and-Docker)
 - 2 · [Open the Library](Open-the-Library)
 - 3 · [Study a package](Study-a-Package)
 - 4 · [Exercises, clues and tests](Exercises-Clues-and-Tests)

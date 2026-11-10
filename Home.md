@@ -33,7 +33,7 @@ flowchart LR
 
 | Learn | Build | Good to know |
 | --- | --- | --- |
-| 1. [Install](Install) | 5. [Choose an AI engine](Choose-an-AI-Engine) | 8. [Slides and academic honesty](Slides-and-Academic-Honesty) |
+| 1. [Install](Install) or [Windows / Docker](Windows-and-Docker) | 5. [Choose an AI engine](Choose-an-AI-Engine) | 8. [Slides and academic honesty](Slides-and-Academic-Honesty) |
 | 2. [Open the Library](Open-the-Library) | 6. [Build your own chapter](Build-Your-Own-Chapter) | 9. [Troubleshooting](Troubleshooting) |
 | 3. [Study a package](Study-a-Package) | 7. [Command line and any AI agent](Command-Line-and-Any-AI-Agent) | |
 | 4. [Exercises, clues and tests](Exercises-Clues-and-Tests) | | |
