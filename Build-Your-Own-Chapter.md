@@ -38,7 +38,7 @@ flowchart TB
     direction LR
     exercises --> session --> build --> review --> slides
   end
-  cards --> exercises
+  A --> B
   classDef book fill:#e3f3ec,stroke:#1d9e75;
   class map,highlight,lecture,cards,review book;
 ```
