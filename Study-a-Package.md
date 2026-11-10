@@ -79,7 +79,9 @@ A paper package (here FAST-LIO2) adds:
 
 ## The annotated chapter needs your copy of the book
 
-Book pages are copyrighted, so the repository doesn't include them. If you own the book (or borrowed the PDF from
+The two open examples (`labbe-kbf 4`, `sola-microlie 1`) ship with their PDFs in `library/open/`, so their annotated
+pages appear on their own the first time you open the Reader. For the other packages, book pages are copyrighted, so
+the repository doesn't include them. If you own the book (or borrowed the PDF from
 your library), Chalk annotates it on your machine with the package's highlights and margin notes. No AI is involved:
 
 ```bash

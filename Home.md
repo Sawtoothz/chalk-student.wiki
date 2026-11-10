@@ -18,10 +18,17 @@ self-study kits. An AI agent writes each package, and a second AI pass reviews i
 
 | Package | Source | Id |
 | --- | --- | --- |
+| ⭐ One-dimensional Kalman filters (open example, book included) | Labbe, *Kalman and Bayesian Filters in Python*, ch. 4 | `labbe-kbf 4` |
+| ⭐ A micro Lie theory for state estimation (open example, paper included) | Solà, Deray, Atchuthan, 2018 (paper) | `sola-microlie 1` |
 | Nonparametric filters: histogram and particle filters | Thrun, Burgard, Fox, *Probabilistic Robotics*, ch. 4 | `thrun-pr 4` |
 | Robot motion: velocity and odometry models | *Probabilistic Robotics*, ch. 5 | `thrun-pr 5` |
 | A tour of multiple view geometry | Hartley, Zisserman, *Multiple View Geometry*, ch. 1 | `hz-mvg2 1` |
 | FAST-LIO2: LiDAR-inertial odometry | Xu et al., 2021 (paper) | `xu-fastlio2 1` |
+
+> [!TIP]
+> **Start with the ⭐ open examples.** Their book and paper are openly licensed (CC BY 4.0 and CC BY-NC-SA 4.0), so
+> they ship in `library/open/` and the Reader shows the annotated pages with no extra step. Labbe's chapter is a gentle
+> first Kalman filter; Solà's paper is a short, readable introduction to Lie groups for robotics.
 
 ## Where to go
 
@@ -44,5 +51,5 @@ flowchart LR
 > pass is to understand the chapter.
 
 > [!TIP]
-> Studying the four included packages needs **no AI account and no internet** once installed. You only need an AI
+> Studying the six included packages needs **no AI account and no internet** once installed. You only need an AI
 > agent to build new packages.
