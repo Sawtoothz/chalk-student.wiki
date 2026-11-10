@@ -28,7 +28,7 @@ self-study kits. An AI agent writes each package, and a second AI pass reviews i
 ```mermaid
 flowchart LR
   A[Install] --> B[Open the Library] --> C[Study a package] --> D[Exercises, clues and tests]
-  D -. later .-> E[Choose an AI engine] --> F[Build your own chapter]
+  D -->|later| E[Choose an AI engine] --> F[Build your own chapter]
 ```
 
 | Learn | Build | Good to know |
