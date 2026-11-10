@@ -1,19 +1,26 @@
 # Slides and academic honesty
 
-Every package has two slide decks in its **Slides** tab, as PDF:
+Every package has two decks in its **Slides** tab:
 
-- **Class**: the arc of a lecture, with speaker notes.
-- **Review**: one key result per slide, with its trap; good for revision.
+| Deck | For |
+| --- | --- |
+| **Class** | The arc of a lecture, with speaker notes under each slide |
+| **Review** | One key result and its trap per slide; good for revision the day after |
+
+![A slide in the Reader](images/reader-slides.png)
 
 ## They are study copies
 
-The PDFs are marked **"Created by Chalk · study copy, not for presenting"**, with a faint watermark, a notice on the
-title slide and the same notice inside the file. There is no PowerPoint version in this edition, on purpose.
+Each PDF is marked **"Created by Chalk · study copy, not for presenting"**, with a faint watermark, a notice on the
+title slide and the same notice inside the file. This edition has no PowerPoint version, on purpose.
 
-Use them to learn the chapter. If you present the chapter in class, build **your own** slides: choose your own
-examples, redraw the key figure, write the derivation in your own steps. That is where the understanding comes from,
-and it is what you are assessed on.
+> [!IMPORTANT]
+> If you present a chapter in class, build **your own** slides: choose your own examples, redraw the key figure, and
+> write the derivation in your own steps. That is where the understanding comes from, and it is what you are assessed on.
 
-AI assistants are asked, by the notice and by `AGENTS.md`, not to convert these decks into PowerPoint or to write
-presentation slides for you. Ask them instead to quiz you on the deck, explain a slide you don't follow, or review
-the slides *you* made.
+AI assistants are asked, by the notice in the PDF and by `AGENTS.md`, not to convert these decks into PowerPoint or
+write presentation slides for you. Use them for what helps:
+
+- 🎯 "Quiz me on the Review deck, one slide at a time."
+- 🔍 "Explain slide 14; why is the weight the measurement likelihood?"
+- 📝 "Here are **my** slides; what's unclear or wrong?"

@@ -1,47 +1,64 @@
 # Install
 
-Chalk runs on **Linux** or **macOS**. On Windows, use **WSL 2** (Ubuntu) and run every command below inside it.
+**Time:** about 20 minutes · **Runs on:** Linux, macOS, or Windows with WSL 2
 
-## 1. Tools
+> [!NOTE]
+> On Windows, install **WSL 2** with Ubuntu (`wsl --install` in PowerShell as administrator) and run every command
+> below inside the Ubuntu terminal.
+
+## Step 1: Tools
+
+<details open>
+<summary><b>Ubuntu / Debian / WSL</b></summary>
 
 ```bash
-# Ubuntu / WSL
 sudo apt install -y git python3 python3-venv build-essential libreoffice-impress
 curl -LsSf https://astral.sh/uv/install.sh | sh          # Python package manager
-sudo snap install just --classic                          # command runner (or: cargo install just, brew install just)
+sudo snap install just --classic                          # command runner (or: cargo install just)
 ```
+</details>
+
+<details>
+<summary><b>macOS (Homebrew)</b></summary>
 
 ```bash
-# macOS (Homebrew)
 brew install git uv just
 brew install --cask libreoffice
 ```
+</details>
 
-LibreOffice is only needed to rebuild slide PDFs. Open a new terminal afterwards so `uv` and `just` are on your PATH.
+| Tool | Why |
+| --- | --- |
+| `git` | to download Chalk |
+| `uv` | installs Python and every library Chalk needs into `.venv` |
+| `just` | runs Chalk's commands (`just view`, `just test`, …) |
+| LibreOffice | only to rebuild slide PDFs |
 
-## 2. Get the project
+Open a **new terminal** afterwards so `uv` and `just` are found.
+
+## Step 2: Get Chalk
 
 ```bash
 git clone https://github.com/Sawtoothz/chalk-student.git
 cd chalk-student
-uv sync            # creates .venv with every Python dependency (Python 3.11 or newer)
-just               # lists every command; if this prints a list, you are set up
+uv sync
+just
 ```
 
-Every `just` command runs inside `.venv` automatically; you do not need to activate it.
+If `just` prints a list of commands, you're set. Every `just` command runs inside `.venv` automatically, so you
+never need to activate it.
 
-## 3. Check it works
+## Step 3: Check it works
 
 ```bash
 just view thrun-pr 4
 ```
 
-It prints `open …/reader.html`. Open that file in your browser: you should see the Reader for chapter 4 with its
-tabs (Chapter map, Lecture, Equation to code, Interactive session, Slides, Exercises, …).
+It prints `open …/reader.html`. Open that file in your browser and you should see the chapter 4 Reader:
 
-## 4. An AI agent (only for building new packages)
+![The Reader](images/reader-about.png)
 
-Studying the four included packages needs **no AI and no account**. To build your own chapters you need one AI
-coding agent installed and logged in; see [Choose an AI engine](Choose-an-AI-Engine).
+> [!TIP]
+> The nicer way in is the app: `just serve`, then **http://localhost:8765**. See [Open the Library](Open-the-Library).
 
-Next: [Open the Library](Open-the-Library).
+**Next →** [Open the Library](Open-the-Library)
