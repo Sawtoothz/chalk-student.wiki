@@ -30,15 +30,15 @@ handoff:
 
 ```mermaid
 flowchart TB
-  subgraph A ["1 · understand the chapter"]
+  subgraph row1 ["1 · understand the chapter"]
     direction LR
     map --> highlight --> lecture --> cards
   end
-  subgraph B ["2 · practise and package"]
+  subgraph row2 ["2 · practise and package"]
     direction LR
     exercises --> session --> build --> review --> slides
   end
-  A --> B
+  row1 --> row2
   classDef book fill:#e3f3ec,stroke:#1d9e75;
   class map,highlight,lecture,cards,review book;
 ```
