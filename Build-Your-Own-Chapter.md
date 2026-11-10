@@ -29,8 +29,16 @@ handoff:
 ![The Run page](images/run.png)
 
 ```mermaid
-flowchart LR
-  map --> highlight --> lecture --> cards --> exercises --> session --> build --> review --> slides
+flowchart TB
+  subgraph A ["1 · understand the chapter"]
+    direction LR
+    map --> highlight --> lecture --> cards
+  end
+  subgraph B ["2 · practise and package"]
+    direction LR
+    exercises --> session --> build --> review --> slides
+  end
+  cards --> exercises
   classDef book fill:#e3f3ec,stroke:#1d9e75;
   class map,highlight,lecture,cards,review book;
 ```
