@@ -23,7 +23,6 @@ self-study kits. An AI agent writes each package, and a second AI pass reviews i
 | Nonparametric filters: histogram and particle filters | Thrun, Burgard, Fox, *Probabilistic Robotics*, ch. 4 | `thrun-pr 4` |
 | Robot motion: velocity and odometry models | *Probabilistic Robotics*, ch. 5 | `thrun-pr 5` |
 | A tour of multiple view geometry | Hartley, Zisserman, *Multiple View Geometry*, ch. 1 | `hz-mvg2 1` |
-| FAST-LIO2: LiDAR-inertial odometry | Xu et al., 2021 (paper) | `xu-fastlio2 1` |
 
 > [!TIP]
 > **Start with the ⭐ open examples.** Their book and paper are openly licensed (CC BY 4.0 and CC BY-NC-SA 4.0), so
@@ -51,5 +50,5 @@ flowchart LR
 > pass is to understand the chapter.
 
 > [!TIP]
-> Studying the six included packages needs **no AI account and no internet** once installed. You only need an AI
+> Studying the five included packages needs **no AI account and no internet** once installed. You only need an AI
 > agent to build new packages.

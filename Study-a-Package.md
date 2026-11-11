@@ -73,7 +73,7 @@ The five tiers. How to work them is on [Exercises, clues and tests](Exercises-Cl
 
 ![Implementation plan](images/reader-implementation.png)
 
-A paper package (here FAST-LIO2) adds:
+A paper package (here Solà et al., A micro Lie theory) adds:
 - **Implementation**: how to build the method, step by step, with a check for each step;
 - **Code anchors**: links to the exact lines in the authors' code that implement each equation.
 
